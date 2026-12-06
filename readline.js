@@ -177,7 +177,7 @@ function executeRoleAction(username, role, actionChoice, targetInput, extraValue
 
             if (actionChoice === "1") {
 
-                let bonus = Number(extraValue);
+                let bonus = Number(extraValue); 
 
                 if (
                     isAccountActive[targetIndex] &&
